@@ -1,0 +1,38 @@
+# 📚 Student Performance Data Analysis - Project1
+
+## 🎯 Project Objective
+
+To utilize the provided student marksheet data to conduct a complete analytical study, identify core performance trends, and derive actionable insights for educational administrators. This project showcases proficiency in data cleaning, feature engineering, and statistical analysis using raw academic records.
+
+---
+
+## 📁 Dataset Overview
+
+* **Source File:** `Dashboard - Students-Marksheet.xlsx - Student Marks.csv`
+* **Format:** CSV (originally Excel/Marksheet format)
+* **Purpose:** Contains the raw academic records for a cohort of students.
+
+### Key Data Fields
+
+| Column Name | Description |
+| :--- | :--- |
+| **ID** | Unique student identifier. |
+| **Name** | Student's name. |
+| **Marks in Math (Out of 100)** | Raw score in Mathematics. |
+| **Marks in Physics (Out of 100)** | Raw score in Physics. |
+| **Marks in Chemistry (Out of 100)** | Raw score in Chemistry. |
+| **Percentage** | Pre-calculated overall score percentage. |
+
+---
+
+## 📈 Analytical Goals
+
+The following steps define the complete scope of the intended analysis using this raw dataset:
+
+1.  **Data Quality Check:** Identify and handle potential errors (e.g., non-numeric values like 'A' in mark columns) and verify the accuracy of the pre-calculated `Percentage`.
+2.  **Feature Engineering:** Create high-value metrics, including a **Pass/Fail Status** and a categorical **Grade** (e.g., Distinction, First Class, Second Class).
+3.  **Exploratory Data Analysis (EDA):**
+    * Determine the **Overall Class Average** and **Pass Rate**.
+    * Identify the **Highest and Lowest** performing subjects.
+    * Analyze the distribution of students across the newly created **Grade** categories.
+4.  **Final Deliverable:** Visualize the final insights using a BI tool (e.g., Power BI/Tableau) or a Python notebook for a clear, stakeholder-friendly report.
